@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T01:33:17Z",
+  "updated_at": "2026-12-08T17:56:23Z",
   "models": {
     "claude-opus": {
       "last_version": "5.5",
@@ -42,14 +42,14 @@
       "days_until": -73
     },
     "nano-banana": {
-      "last_version": "2.1",
-      "last_date": "2026-10-06",
-      "predicted_date": "2026-11-24",
-      "predicted_version": "2.2?",
-      "confidence_range_days": 127,
-      "mean_interval_days": 56,
-      "median_interval_days": 49,
-      "days_until": -14
+      "last_version": "3",
+      "last_date": "2026-12-08",
+      "predicted_date": "2027-02-26",
+      "predicted_version": "4?",
+      "confidence_range_days": 105,
+      "mean_interval_days": 71,
+      "median_interval_days": 80,
+      "days_until": 80
     },
     "gpt-image": {
       "last_version": "2.5",

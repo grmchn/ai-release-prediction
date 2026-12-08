@@ -806,6 +806,14 @@
       "source": "fal:google/nano-banana-2.1",
       "detected_at": "2026-10-08T13:17:12Z",
       "note": "Nano Banana 2.1 by Google generates images from text prompts, with output resolutions up to 4K, adjustable aspect ratios, and optional web search grounding."
+    },
+    {
+      "version": "3",
+      "date": "2026-12-08",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "source": "https://blog.google/technology/google-deepmind/rss/",
+      "detected_at": "2026-12-08T17:56:23Z",
+      "note": "Nano Banana"
     }
   ],
   "gpt-image": [
