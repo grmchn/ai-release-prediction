@@ -342,6 +342,14 @@
       "source": "https://openai.com/news/rss.xml",
       "detected_at": "2026-11-18T00:47:05Z",
       "note": "GPT-6.2 Astra and Sol"
+    },
+    {
+      "version": "6.3",
+      "date": "2026-12-11",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "https://openai.com/news/rss.xml",
+      "detected_at": "2026-12-12T05:31:34Z",
+      "note": "GPT-6.3 Astra"
     }
   ],
   "gemini-pro": [
