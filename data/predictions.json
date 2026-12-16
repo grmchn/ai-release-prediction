@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:48:30Z",
+  "updated_at": "2026-12-16T16:56:33Z",
   "models": {
     "claude-opus": {
       "last_version": "5.5",
@@ -102,14 +102,14 @@
       "days_until": -236
     },
     "kling": {
-      "last_version": "v4",
-      "last_date": "2026-10-21",
-      "predicted_date": "2027-01-23",
-      "predicted_version": "v5?",
-      "confidence_range_days": 183,
-      "mean_interval_days": 128,
-      "median_interval_days": 94,
-      "days_until": 38
+      "last_version": "v4.5",
+      "last_date": "2026-12-14",
+      "predicted_date": "2027-02-18",
+      "predicted_version": "v4.6?",
+      "confidence_range_days": 198,
+      "mean_interval_days": 112,
+      "median_interval_days": 66,
+      "days_until": 64
     },
     "ltx-video": {
       "last_version": "2-Marking",
