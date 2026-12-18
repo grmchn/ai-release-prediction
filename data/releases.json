@@ -350,6 +350,14 @@
       "source": "https://openai.com/news/rss.xml",
       "detected_at": "2026-12-12T05:31:34Z",
       "note": "GPT-6.3 Astra"
+    },
+    {
+      "version": "1.2",
+      "date": "2026-12-18",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "https://openai.com/news/rss.xml",
+      "detected_at": "2026-12-18T21:48:04Z",
+      "note": "GPT-Live"
     }
   ],
   "gemini-pro": [
