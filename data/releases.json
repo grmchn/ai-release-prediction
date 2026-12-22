@@ -358,6 +358,14 @@
       "source": "https://openai.com/news/rss.xml",
       "detected_at": "2026-12-18T21:48:04Z",
       "note": "GPT-Live"
+    },
+    {
+      "version": "6.3 Astra",
+      "date": "2026-12-22",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "https://openai.com/news/rss.xml",
+      "detected_at": "2026-12-22T22:57:13Z",
+      "note": "GPT-6.3 Astra"
     }
   ],
   "gemini-pro": [

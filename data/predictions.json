@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:46:58Z",
+  "updated_at": "2026-12-22T22:57:13Z",
   "models": {
     "claude-opus": {
       "last_version": "5.5",
@@ -12,14 +12,14 @@
       "days_until": -59
     },
     "gpt": {
-      "last_version": "1.2",
-      "last_date": "2026-12-18",
-      "predicted_date": "2027-01-10",
-      "predicted_version": "1.3?",
-      "confidence_range_days": 17,
-      "mean_interval_days": 20,
-      "median_interval_days": 23,
-      "days_until": 19
+      "last_version": "6.3 Astra",
+      "last_date": "2026-12-22",
+      "predicted_date": "2027-01-05",
+      "predicted_version": "6.4 Astra?",
+      "confidence_range_days": 20,
+      "mean_interval_days": 14,
+      "median_interval_days": 14,
+      "days_until": 14
     },
     "gemini-pro": {
       "last_version": "4",
